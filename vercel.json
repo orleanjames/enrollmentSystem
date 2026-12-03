@@ -1,6 +1,7 @@
+
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "client/dist",
-  "installCommand": "npm install && npm install --prefix client",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
   "framework": "vite"
 }
