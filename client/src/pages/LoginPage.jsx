@@ -34,18 +34,14 @@ export default function LoginPage() {
           <div>
             <div className="mb-8 inline-flex rounded-2xl bg-white/10 p-3"><GraduationCap size={36} /></div>
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-school-200">Academic Services Portal</p>
-            <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl">School Enrollment System</h1>
+            <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl">KABSU MANILA</h1>
             <p className="mt-4 max-w-md text-sm leading-6 text-school-100">A single portal for enrollment applications, clearance checking, class schedules, grades, and student records.</p>
-          </div>
-          <div className="mt-12 border-t border-white/15 pt-5 text-xs text-school-100">
-            <p className="font-semibold">Kabsu Manila · Tondo, Manila</p>
-            <p className="mt-1">White and green academic portal interface</p>
           </div>
         </section>
         <section className="p-7 sm:p-10">
           <div className="mb-8">
             <div className="mb-2 inline-flex rounded-xl bg-school-50 p-2 text-school-700"><LockKeyhole size={21} /></div>
-            <h2 className="text-2xl font-bold text-gray-900">Welcome back</h2>
+            <h2 className="text-2xl font-bold text-gray-900">Welcome!</h2>
             <p className="mt-1 text-sm text-gray-500">Log in using the account provided by your administrator.</p>
           </div>
           {error && <div className="mb-5"><Notice type="error">{error}</Notice></div>}
