@@ -65,7 +65,19 @@ export default function AccountSettingsPage() {
           <div><label className="field-label">First Name</label>{locked(form.first_name)}</div>
           <div><label className="field-label">Middle Name (Optional)</label><input className="field" maxLength={60} value={form.middle_name || ''} onChange={(e) => update('middle_name', e.target.value)} /></div>
           <div><label className="field-label">Last Name</label>{locked(form.last_name)}</div>
-          <div><label className="field-label">Department</label><DepartmentSelect className="field" value={form.department} onChange={(value) => update('department', value)} /></div>
+          <div>
+            <label className="field-label">Department</label>
+            <select
+              className="field"
+              value={form.department || ''}
+              onChange={(e) => update('department', e.target.value)}
+            >
+              <option value="">Select Department</option>
+              <option value="College of Information Technology">College of Information Technology</option>
+              <option value="College of Education">College of Education</option>
+              <option value="College of Business Administration">College of Business Administration</option>
+            </select>
+          </div>
           <div><label className="field-label">Contact Number</label><input className="field" value={form.contact_number || ''} onChange={(e) => update('contact_number', e.target.value)} /></div>
         </> : <>
           <div><label className="field-label">Student Number (Locked)</label>{locked(form.student_number)}</div>
@@ -76,7 +88,7 @@ export default function AccountSettingsPage() {
           <div><label className="field-label">Year Level</label>{locked(form.year_level)}</div>
           <div><label className="field-label">Student Type</label>{locked(form.student_type, 'capitalize')}</div>
           <div><label className="field-label">Contact Number</label><input className="field" value={form.contact_number || ''} onChange={(e) => update('contact_number', e.target.value)} /></div>
-          <div><label className="field-label">Birth Date</label><input type="date" className="field" value={form.birth_date?.slice(0,10) || ''} onChange={(e) => update('birth_date', e.target.value)} /></div>
+          <div><label className="field-label">Birth Date</label><input type="date" className="field" value={form.birth_date?.slice(0, 10) || ''} onChange={(e) => update('birth_date', e.target.value)} /></div>
           <div><label className="field-label">Barangay</label><input className="field" value={form.barangay || ''} onChange={(e) => update('barangay', e.target.value)} placeholder="Barangay" /></div>
           <div><label className="field-label">City / Municipality</label><input className="field" value={form.city_municipality || ''} onChange={(e) => update('city_municipality', e.target.value)} placeholder="City or Municipality" /></div>
           <div><label className="field-label">Province</label><input className="field" value={form.province || ''} onChange={(e) => update('province', e.target.value)} placeholder="Province" /></div>
